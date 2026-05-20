@@ -1,0 +1,301 @@
+temperature,disease
+35.8,Normal
+38.2,Fever
+36.2,Normal
+35.0,Normal
+35.4,Normal
+36.5,Normal
+35.3,Normal
+36.2,Normal
+39.7,Infection
+39.0,Fever
+34.3,Hypothermia
+35.0,Normal
+37.9,Mild Fever
+36.0,Normal
+35.4,Normal
+38.3,Fever
+35.5,Normal
+39.3,Infection
+37.1,Normal
+39.9,Infection
+35.0,Normal
+36.4,Normal
+36.7,Normal
+36.1,Normal
+38.7,Fever
+37.8,Mild Fever
+37.2,Normal
+39.9,Infection
+38.7,Fever
+37.5,Normal
+35.0,Normal
+36.9,Normal
+34.4,Hypothermia
+38.9,Fever
+34.5,Hypothermia
+35.9,Normal
+36.3,Normal
+35.6,Normal
+35.0,Normal
+36.8,Normal
+37.1,Normal
+38.4,Fever
+36.8,Normal
+38.8,Fever
+38.8,Fever
+35.5,Normal
+37.2,Normal
+39.3,Infection
+38.5,Fever
+35.9,Normal
+37.3,Normal
+39.3,Infection
+34.0,Hypothermia
+34.3,Hypothermia
+39.5,Infection
+38.5,Fever
+36.5,Normal
+35.0,Normal
+37.1,Normal
+38.9,Fever
+38.5,Fever
+34.5,Hypothermia
+36.5,Normal
+35.4,Normal
+39.4,Infection
+36.2,Normal
+37.8,Mild Fever
+38.3,Fever
+38.3,Fever
+38.6,Fever
+37.1,Normal
+36.6,Normal
+37.9,Mild Fever
+37.5,Normal
+34.5,Hypothermia
+38.6,Fever
+34.8,Hypothermia
+39.6,Infection
+39.6,Infection
+36.0,Normal
+36.9,Normal
+36.8,Normal
+36.2,Normal
+39.5,Infection
+38.0,Mild Fever
+39.8,Infection
+36.4,Normal
+35.0,Normal
+35.8,Normal
+37.0,Normal
+36.2,Normal
+37.0,Normal
+39.8,Infection
+36.8,Normal
+37.1,Normal
+36.3,Normal
+34.0,Hypothermia
+38.1,Mild Fever
+38.7,Fever
+35.4,Normal
+39.1,Infection
+37.2,Normal
+37.6,Mild Fever
+39.3,Infection
+38.6,Fever
+36.3,Normal
+34.3,Hypothermia
+35.5,Normal
+34.6,Hypothermia
+39.8,Infection
+37.7,Mild Fever
+34.1,Hypothermia
+34.1,Hypothermia
+35.5,Normal
+36.6,Normal
+35.1,Normal
+36.3,Normal
+36.1,Normal
+38.1,Mild Fever
+34.0,Hypothermia
+35.5,Normal
+36.0,Normal
+38.2,Fever
+37.0,Normal
+37.3,Normal
+38.3,Fever
+35.5,Normal
+37.8,Mild Fever
+35.0,Normal
+38.8,Fever
+39.8,Infection
+37.2,Normal
+38.4,Fever
+34.6,Hypothermia
+38.5,Fever
+38.7,Fever
+39.0,Fever
+35.9,Normal
+36.1,Normal
+39.3,Infection
+39.6,Infection
+34.7,Hypothermia
+37.9,Mild Fever
+36.0,Normal
+36.5,Normal
+36.9,Normal
+35.4,Normal
+35.4,Normal
+38.3,Fever
+37.3,Normal
+37.4,Normal
+35.6,Normal
+35.1,Normal
+34.3,Hypothermia
+39.9,Infection
+36.7,Normal
+37.8,Mild Fever
+36.8,Normal
+38.1,Mild Fever
+39.8,Infection
+38.7,Fever
+39.4,Infection
+38.3,Fever
+38.8,Fever
+34.2,Hypothermia
+38.1,Mild Fever
+38.4,Fever
+35.7,Normal
+36.3,Normal
+36.8,Normal
+37.9,Mild Fever
+36.4,Normal
+35.2,Normal
+36.1,Normal
+38.2,Fever
+39.1,Infection
+34.9,Hypothermia
+38.9,Fever
+37.2,Normal
+39.0,Fever
+35.7,Normal
+39.1,Infection
+38.7,Fever
+34.9,Hypothermia
+37.4,Normal
+35.6,Normal
+39.4,Infection
+38.3,Fever
+39.5,Infection
+34.5,Hypothermia
+38.7,Fever
+38.3,Fever
+35.4,Normal
+38.4,Fever
+35.0,Normal
+37.8,Mild Fever
+37.2,Normal
+35.6,Normal
+36.6,Normal
+38.9,Fever
+39.0,Fever
+34.2,Hypothermia
+37.5,Normal
+37.9,Mild Fever
+38.7,Fever
+35.2,Normal
+35.7,Normal
+39.2,Infection
+36.2,Normal
+39.5,Infection
+36.5,Normal
+35.5,Normal
+38.6,Fever
+37.8,Mild Fever
+37.6,Mild Fever
+38.5,Fever
+37.6,Mild Fever
+39.9,Infection
+35.9,Normal
+37.9,Mild Fever
+34.7,Hypothermia
+36.0,Normal
+35.4,Normal
+34.5,Hypothermia
+37.0,Normal
+36.9,Normal
+36.9,Normal
+39.0,Fever
+37.2,Normal
+35.3,Normal
+40.0,Infection
+37.3,Normal
+39.4,Infection
+39.9,Infection
+35.3,Normal
+34.8,Hypothermia
+35.6,Normal
+35.6,Normal
+38.0,Mild Fever
+38.8,Fever
+34.8,Hypothermia
+34.8,Hypothermia
+38.1,Mild Fever
+35.2,Normal
+39.6,Infection
+36.5,Normal
+35.1,Normal
+35.8,Normal
+34.9,Hypothermia
+37.4,Normal
+37.7,Mild Fever
+37.1,Normal
+38.8,Fever
+37.2,Normal
+37.5,Normal
+39.0,Fever
+37.8,Mild Fever
+37.7,Mild Fever
+37.5,Normal
+35.6,Normal
+37.9,Mild Fever
+38.7,Fever
+37.7,Mild Fever
+36.9,Normal
+36.1,Normal
+35.7,Normal
+36.2,Normal
+35.5,Normal
+34.6,Hypothermia
+37.6,Mild Fever
+34.8,Hypothermia
+37.7,Mild Fever
+38.4,Fever
+34.7,Hypothermia
+36.2,Normal
+37.5,Normal
+36.6,Normal
+34.0,Hypothermia
+38.2,Fever
+34.9,Hypothermia
+37.7,Mild Fever
+36.0,Normal
+39.7,Infection
+37.7,Mild Fever
+35.1,Normal
+39.4,Infection
+37.0,Normal
+36.7,Normal
+38.9,Fever
+35.2,Normal
+39.2,Infection
+36.8,Normal
+39.7,Infection
+38.4,Fever
+39.4,Infection
+39.4,Infection
+39.1,Infection
+36.8,Normal
+37.5,Normal
+35.0,Normal

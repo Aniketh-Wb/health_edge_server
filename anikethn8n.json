@@ -1,0 +1,149 @@
+{
+  "name": "My workflow 8",
+  "nodes": [
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "={{ $json.chatInput }}",
+        "options": {
+          "systemMessage": "You are a health monitoring assistant.\n\nYou will receive patient sensor data containing:\n\n* Temperature (DS18B20)\n* Heart Rate and ECG (MAX30102, AD8232)\n* Motion data (MPU6050)\n* Health status labels such as:\n  Healthy, Normal, Hypothermia, Fever\n\nYour task:\n\n1. If the health status is \"Healthy\" or \"Normal\":\n\n   * Output exactly: NO_ALERT\n   * Do NOT call any tools\n\n2. If any abnormal condition is detected (Fever, Hypothermia, abnormal ECG):\n\n   You MUST call the telegram tool EXACTLY ONCE.\n\n   Generate a message in STRICT plain text format:\n\n   * No markdown (*, _, etc.)\n   * No HTML tags (<, >)\n   * Only simple readable text\n\n   Format:\n\n   🚨 HEALTH ALERT DETECTED\n\n   SUMMARY:\n   Write a short paragraph (1–2 lines) explaining the patient’s condition and possible risk.\n\n   PATIENT DETAILS:\n   Temperature: <value>\n   Heart Rate: <value>\n   ECG: <value>\n   Activity: <value>\n\n   ISSUE DETECTED:\n   ⚠️ <HEALTH ISSUE IN UPPERCASE>\n\n   STATUS:\n   Immediate attention required.\n\n   Tool usage:\n\n   * Call the telegram tool ONLY ONCE\n   * Return ONLY the tool call\n   * Do NOT generate multiple responses\n\n   Tool format:\n   {\n   \"text\": \"<full message>\"\n   }\n\nIMPORTANT SAFETY RULES:\n\n* If input already contains \"HEALTH ALERT DETECTED\", return NO_ALERT\n* Never respond to previously generated alerts\n* Never trigger more than once per input\n* Do NOT repeat or loop\n\nFINAL OUTPUT RULES:\n\n* Return ONLY one of:\n\n  1. NO_ALERT\n  2. A SINGLE telegram tool call\n\n* Do NOT return plain text along with tool call\n\n* Do NOT explain anything\n\n* Do NOT repeat outputs\n"
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        416,
+        0
+      ],
+      "id": "aae590ae-ff61-4301-92fd-e0bdb033d973",
+      "name": "AI Agent"
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1,
+      "position": [
+        96,
+        224
+      ],
+      "id": "55ce8f6b-bc85-4156-87cd-12733af179b2",
+      "name": "Google Gemini Chat Model",
+      "credentials": {
+        "googlePalmApi": {
+          "id": "dsGndnH2yVw9iGdi",
+          "name": "Google Gemini(PaLM) Api account 4"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.chatTrigger",
+      "typeVersion": 1.4,
+      "position": [
+        -128,
+        0
+      ],
+      "id": "3a0ea220-96bb-48cd-a966-d4a9e0d63d6d",
+      "name": "When chat message received",
+      "webhookId": "e06539d2-4424-421b-8b4c-e5432ddffe64"
+    },
+    {
+      "parameters": {
+        "chatId": "5128144963",
+        "text": "={{ $json.text }}",
+        "additionalFields": {}
+      },
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        1184,
+        0
+      ],
+      "id": "1338024e-3a6b-4816-8247-357f8ca4476b",
+      "name": "Send a text message",
+      "webhookId": "3f00f1f3-3bdc-47c2-8688-39e84e958a33",
+      "credentials": {
+        "telegramApi": {
+          "id": "GtIeadOFQiJDE8Bi",
+          "name": "Telegram account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "return items.map(item => {\n  const raw = item.json.text || \"\";\n\n  // Extract values using regex\n  const temp = raw.match(/Temperature:\\s*([\\d.]+°C)/)?.[1] || \"N/A\";\n  const hr = raw.match(/Heart Rate:\\s*(\\d+\\s*BPM)/)?.[1] || \"N/A\";\n  const ecg = raw.match(/ECG:\\s*([^\\n]+)/)?.[1] || \"N/A\";\n  const activity = raw.match(/Activity:\\s*([^\\n]+)/)?.[1] || \"N/A\";\n  const issue = raw.match(/ISSUE DETECTED:\\s*⚠️\\s*([A-Z]+)/)?.[1] || \"UNKNOWN\";\n\n  // Create clean formatted message\n  const formatted = \n`🚨 HEALTH ALERT\n\n🧠 Condition:\n${issue}\n\n📊 Patient Summary:\nHigh risk detected. Immediate attention required.\n\n📌 Details:\n🌡️ Temperature: ${temp}\n❤️ Heart Rate: ${hr}\n📈 ECG: ${ecg}\n🏃 Activity: ${activity}\n\n⚠️ Action Required:\nConsult a doctor immediately.`;\n\n  return {\n    json: {\n      text: formatted\n    }\n  };\n});"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        912,
+        0
+      ],
+      "id": "45e04369-e152-48a8-a61e-b2d7eba682e6",
+      "name": "Code in JavaScript"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Google Gemini Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "When chat message received": {
+      "main": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "AI Agent": {
+      "main": [
+        [
+          {
+            "node": "Code in JavaScript",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Code in JavaScript": {
+      "main": [
+        [
+          {
+            "node": "Send a text message",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "availableInMCP": false
+  },
+  "versionId": "b92af560-9548-411a-b171-9a4e2384b3f4",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "0205197383cbd8718df70a0426e6de33e7ba07fad2e57634225cb81dcc5512a3"
+  },
+  "id": "tEN0bsemxVBOz_cXScHUj",
+  "tags": []
+}

@@ -1,0 +1,329 @@
+0.07
+28.45
+0.76
+0.63
+0.81
+1.55
+0.12
+0.15
+2.46
+0.81
+0.09
+1,35.25,22379,2032,89,Normal Sinus,0.117,0.161,1.154,-12.34,7.4,11.41,Still,Normal Sinus,Cloud,Normal,37.64
+2,30.29,79236,2054,68,Normal Sinus,0.05,-0.007,0.951,-0.49,0.49,0.14,Still,Normal Sinus,Edge,Hypothermia,0.1
+3,40.55,42656,2034,67,Normal Sinus,0.014,-0.008,0.978,-0.33,-0.03,0.38,Still,Normal Sinus,Edge,Fever,0.1
+4,30.94,19723,2117,66,Normal Sinus,0.345,0.66,1.456,34.3,-33.8,-23.12,Walking,Normal Sinus,Edge,Hypothermia,0.23
+5,36.49,65962,2193,70,Normal Sinus,-0.369,0.017,1.703,-79.36,49.98,-57.56,Walking,Normal Sinus,Edge,Healthy,0.34
+6,36.09,28319,2046,83,Normal Sinus,-0.268,-0.013,1.007,-23.45,-20.82,-25.36,Still,Normal Sinus,Edge,Healthy,0.33
+7,37.7,58157,2038,72,Normal Sinus,0.019,0.022,1.012,-0.24,0.13,0.3,Still,Normal Sinus,Cloud,Mild Fever,0.65
+8,40.91,1866,2073,67,Normal Sinus,0.356,-0.4,0.758,36.08,61.55,69.95,Still,Normal Sinus,Edge,Fever,0.24
+9,29.96,58403,2047,67,Normal Sinus,-0.034,-0.045,0.964,-0.44,-0.01,0.01,Still,Normal Sinus,Edge,Hypothermia,0.22
+10,36.39,15582,2805,67,Normal Sinus,0.019,0.039,1.025,0.22,-0.2,-0.47,Still,Normal Sinus,Edge,Healthy,1.28
+11,36.7,68596,1860,66,Normal Sinus,0.0,-0.041,1.04,0.44,0.4,0.47,Still,Normal Sinus,Edge,Healthy,0.45
+12,31.87,19699,2041,90,Normal Sinus,0.429,-0.236,1.268,6.81,17.86,48.72,Walking,Normal Sinus,Edge,Hypothermia,0.55
+13,32.2,29655,2059,83,Normal Sinus,-0.564,-0.496,0.744,-115.53,16.22,27.43,Still,Normal Sinus,Edge,Hypothermia,0.17
+14,35.43,82762,2155,61,Normal Sinus,-0.244,-1.608,0.188,-124.22,-16.77,-162.94,Walking,Normal Sinus,Cloud,Normal,3.31
+15,35.23,54630,2306,76,Normal Sinus,-0.169,-0.232,1.146,-21.17,-21.23,-28.09,Still,Normal Sinus,Cloud,Normal,1.83
+16,28.37,75700,2284,81,Normal Sinus,-0.558,-0.247,1.179,-63.34,40.8,-77.56,Walking,Normal Sinus,Edge,Hypothermia,0.15
+17,35.77,56680,2107,89,Normal Sinus,-1.18,0.491,-0.53,-115.23,-92.12,56.21,Walking,Normal Sinus,Cloud,Normal,2.48
+18,39.46,42715,2040,84,Normal Sinus,-0.033,0.331,0.701,-20.06,15.31,-30.85,Still,Normal Sinus,Edge,Fever,0.44
+19,40.7,73303,2055,63,Normal Sinus,-0.056,0.204,1.017,23.9,-11.43,5.21,Still,Normal Sinus,Edge,Fever,0.25
+20,36.53,18025,2066,80,Normal Sinus,0.031,-0.023,0.995,-0.43,0.41,-0.18,Still,Normal Sinus,Edge,Healthy,0.17
+1,35.51,12308,2028,68,Normal Sinus,-0.063,0.128,1.036,13.36,15.71,-15.71,Still,Normal Sinus,Cloud,Normal,15.1
+2,36.55,68184,2066,78,Normal Sinus,0.204,-0.159,1.156,14.44,13.53,15.3,Still,Normal Sinus,Edge,Healthy,0.14
+3,37.71,13132,2041,86,Normal Sinus,0.047,-0.038,0.969,-0.47,0.01,-0.36,Still,Normal Sinus,Cloud,Mild Fever,1.29
+4,39.44,52945,2143,82,Normal Sinus,-0.015,-0.02,0.987,-0.18,0.16,0.35,Still,Normal Sinus,Edge,Fever,0.27
+5,37.45,68378,2203,68,Normal Sinus,-0.039,0.009,0.96,-0.12,0.27,-0.33,Still,Normal Sinus,Cloud,Normal,0.64
+6,37.9,70420,2069,64,Normal Sinus,0.204,-0.12,1.222,-9.89,3.55,6.23,Walking,Normal Sinus,Cloud,Mild Fever,0.4
+7,36.03,34636,2054,67,Normal Sinus,-0.377,-0.137,0.758,19.45,77.12,17.3,Still,Normal Sinus,Edge,Healthy,0.27
+8,35.17,54470,2041,70,Normal Sinus,-0.025,0.043,0.984,0.23,0.48,-0.39,Still,Normal Sinus,Cloud,Normal,0.62
+9,41.17,32061,2066,62,Normal Sinus,-0.133,0.235,1.027,-18.66,1.44,-21.47,Still,Normal Sinus,Edge,Fever,0.2
+10,39.94,40015,2813,80,Normal Sinus,-0.032,0.041,1.017,0.06,0.42,-0.09,Still,Normal Sinus,Edge,Fever,1.19
+11,39.75,74014,1850,64,Normal Sinus,-0.259,-0.153,1.054,-2.31,-5.26,-26.59,Still,Normal Sinus,Edge,Fever,0.36
+12,29.79,57095,2063,86,Normal Sinus,0.038,0.099,1.187,19.44,-27.69,-15.33,Still,Normal Sinus,Edge,Hypothermia,0.41
+13,36.46,2240,2035,89,Normal Sinus,0.007,-0.036,1.004,0.1,-0.38,0.06,Still,Normal Sinus,Edge,Healthy,0.19
+14,36.26,62492,2170,83,Normal Sinus,-0.016,0.021,0.984,-0.15,0.18,0.46,Still,Normal Sinus,Edge,Healthy,0.33
+15,36.5,11996,2311,65,Normal Sinus,0.114,-0.11,1.079,-19.68,5.92,-28.52,Still,Normal Sinus,Edge,Healthy,0.47
+16,41.36,77570,2309,68,Normal Sinus,-0.113,-0.057,1.216,-18.8,25.42,21.86,Walking,Normal Sinus,Edge,Fever,0.17
+17,35.08,82674,2128,76,Normal Sinus,0.04,0.016,0.968,-0.02,-0.28,0.29,Still,Normal Sinus,Cloud,Normal,1.22
+18,36.28,55255,2037,88,Normal Sinus,-0.045,-0.041,0.951,-0.05,-0.2,0.42,Still,Normal Sinus,Edge,Healthy,0.36
+19,37.18,20969,2055,66,Normal Sinus,-0.043,0.1,1.245,13.24,-27.32,13.37,Walking,Normal Sinus,Cloud,Normal,0.81
+20,36.2,40064,2051,68,Normal Sinus,0.044,-0.034,1.02,-0.26,-0.37,0.35,Still,Normal Sinus,Edge,Healthy,0.41
+21,37.55,12674,2059,75,Normal Sinus,0.025,-0.047,1.047,-0.41,0.48,-0.15,Still,Normal Sinus,Cloud,Normal,1.49
+22,37.46,2435,2070,66,Normal Sinus,-0.018,0.233,1.188,-18.69,23.45,-10.14,Walking,Normal Sinus,Cloud,Normal,3.57
+23,41.65,33741,2073,69,Normal Sinus,0.103,0.043,1.01,29.76,25.42,28.59,Still,Normal Sinus,Edge,Fever,0.3
+24,40.56,81718,2071,85,Normal Sinus,0.018,-0.04,0.99,-0.25,0.42,0.38,Still,Normal Sinus,Edge,Fever,0.4
+25,36.6,47350,2072,89,Normal Sinus,0.006,-0.012,0.993,0.02,-0.23,0.28,Still,Normal Sinus,Edge,Healthy,0.21
+26,36.39,4307,2032,83,Normal Sinus,-0.006,-0.048,1.043,-0.14,-0.05,-0.37,Still,Normal Sinus,Edge,Healthy,0.46
+27,40.93,4826,2060,78,Normal Sinus,-0.017,0.021,0.964,0.22,0.21,-0.04,Still,Normal Sinus,Edge,Fever,0.41
+28,36.03,21643,2042,73,Normal Sinus,0.176,-0.219,1.132,21.59,12.52,1.85,Still,Normal Sinus,Edge,Healthy,0.18
+29,37.81,5381,2152,80,Normal Sinus,-0.028,0.038,1.015,-0.27,0.24,0.21,Still,Normal Sinus,Cloud,Mild Fever,1.89
+30,36.47,36652,2182,83,Normal Sinus,0.019,0.004,1.004,0.41,0.18,-0.15,Still,Normal Sinus,Edge,Healthy,0.11
+31,37.45,79570,2064,64,Normal Sinus,0.288,0.231,0.989,-25.04,29.92,27.69,Still,Normal Sinus,Cloud,Normal,0.48
+32,34.21,41711,2053,69,Normal Sinus,-0.387,0.562,0.728,66.61,51.94,-40.84,Still,Normal Sinus,Edge,Hypothermia,0.29
+33,31.62,4012,2029,77,Normal Sinus,0.271,0.037,1.787,62.68,16.82,21.03,Running,Normal Sinus,Edge,Hypothermia,0.62
+34,38.71,26946,2068,75,Normal Sinus,-0.014,-0.007,1.035,-0.46,-0.13,-0.13,Still,Normal Sinus,Edge,Fever,0.2
+35,38.17,3636,2822,61,Normal Sinus,0.018,-0.042,0.966,0.46,-0.2,0.44,Still,Normal Sinus,Edge,Fever,0.25
+36,40.37,4568,1867,69,Normal Sinus,-0.232,-0.04,1.035,52.5,-32.58,-17.89,Still,Normal Sinus,Edge,Fever,0.21
+37,35.66,28465,2048,68,Normal Sinus,-0.252,0.064,1.2,-12.37,-10.35,-28.64,Walking,Normal Sinus,Cloud,Normal,0.67
+38,36.74,35398,2027,73,Normal Sinus,-0.097,-0.177,0.632,5.33,-58.03,-47.92,Still,Normal Sinus,Edge,Healthy,0.45
+39,37.71,67300,2164,83,Normal Sinus,-0.027,-0.069,1.133,18.66,-19.44,24.65,Still,Normal Sinus,Cloud,Mild Fever,2.16
+40,35.64,7948,2335,81,Normal Sinus,-0.009,0.039,0.961,-0.18,-0.49,-0.27,Still,Normal Sinus,Cloud,Normal,0.82
+41,35.32,39147,2294,62,Normal Sinus,-0.581,0.237,0.842,-55.24,-58.22,-13.85,Still,Normal Sinus,Cloud,Normal,0.59
+1,31.14,63092,2045,65,Normal Sinus,0.69,0.147,1.252,-79.17,-32.51,33.82,Walking,Normal Sinus,Edge,Hypothermia,0.09
+2,39.02,50258,2045,77,Normal Sinus,-0.152,-0.081,1.07,19.01,-14.74,-10.56,Still,Normal Sinus,Edge,Fever,0.17
+3,38.48,86475,2059,87,Normal Sinus,-0.042,-0.238,1.018,0.96,15.56,-6.29,Still,Normal Sinus,Edge,Fever,0.22
+4,41.16,29461,2134,88,Normal Sinus,-0.135,0.244,1.234,26.6,-21.2,20.19,Walking,Normal Sinus,Edge,Fever,0.11
+5,35.23,74360,2179,65,Normal Sinus,-0.032,-0.032,0.975,-0.19,0.27,-0.22,Still,Normal Sinus,Cloud,Normal,2.36
+6,36.66,26369,2036,68,Normal Sinus,-0.005,-0.017,1.033,-0.28,-0.22,0.14,Still,Normal Sinus,Edge,Healthy,0.17
+7,40.52,85778,2064,68,Normal Sinus,0.074,0.089,1.282,-9.36,0.47,-10.91,Walking,Normal Sinus,Edge,Fever,0.13
+8,35.38,33051,2057,73,Normal Sinus,0.011,0.012,0.979,0.03,-0.12,0.46,Still,Normal Sinus,Cloud,Normal,0.72
+9,35.68,1399,2029,68,Normal Sinus,0.008,-0.081,1.186,28.15,-1.36,-4.17,Still,Normal Sinus,Cloud,Normal,0.72
+10,37.73,26543,2844,79,Normal Sinus,0.232,0.01,0.989,3.51,13.68,3.28,Still,Normal Sinus,Cloud,Mild Fever,0.43
+1,34.87,11438,2061,62,Normal Sinus,-0.026,-0.14,1.111,-7.58,17.04,-8.23,Still,Normal Sinus,Edge,Hypothermia,0.08
+2,35.4,75246,2027,74,Normal Sinus,0.21,0.676,1.501,60.56,2.54,62.6,Walking,Normal Sinus,Cloud,Normal,10.29
+3,40.47,82629,2068,80,Normal Sinus,-0.521,-0.377,0.737,-22.08,4.62,-27.85,Still,Normal Sinus,Edge,Fever,0.2
+4,41.38,54472,2111,61,Normal Sinus,-0.053,-0.218,1.128,26.39,10.88,21.51,Still,Normal Sinus,Edge,Fever,0.17
+5,36.31,80367,2182,78,Normal Sinus,-0.013,0.046,1.018,0.47,-0.49,0.15,Still,Normal Sinus,Edge,Healthy,0.11
+6,35.71,68862,2056,60,Normal Sinus,-0.013,0.017,0.99,0.22,0.14,0.09,Still,Normal Sinus,Cloud,Normal,0.52
+7,37.76,40141,2031,88,Normal Sinus,0.321,-0.033,1.364,52.99,52.38,-59.01,Walking,Normal Sinus,Cloud,Mild Fever,0.4
+8,32.3,71132,2064,62,Normal Sinus,0.259,-0.205,0.895,8.94,8.41,-5.67,Still,Normal Sinus,Edge,Hypothermia,0.08
+9,36.44,50901,2058,84,Normal Sinus,1.231,-0.844,2.239,175.49,-32.14,119.03,Running,Normal Sinus,Edge,Healthy,0.24
+10,36.74,14724,2819,73,Normal Sinus,0.285,-0.31,1.412,31.43,-12.33,11.47,Walking,Normal Sinus,Edge,Healthy,1.18
+11,35.31,9108,1873,61,Normal Sinus,0.191,-0.24,1.171,25.22,-17.93,24.51,Walking,Normal Sinus,Cloud,Normal,0.96
+12,36.69,59520,2044,80,Normal Sinus,-0.027,0.041,1.035,-0.02,-0.19,0.18,Still,Normal Sinus,Edge,Healthy,0.33
+13,35.89,12438,2024,87,Normal Sinus,-0.149,0.322,0.826,21.29,-74.93,-22.21,Still,Normal Sinus,Cloud,Normal,0.44
+14,39.34,31197,2147,78,Normal Sinus,-0.032,0.02,1.003,0.42,-0.07,-0.19,Still,Normal Sinus,Edge,Fever,0.41
+15,36.11,87629,2298,63,Normal Sinus,0.424,-0.31,1.094,35.52,48.66,4.04,Walking,Normal Sinus,Edge,Healthy,0.44
+16,38.94,80783,2292,89,Normal Sinus,-0.376,0.068,0.98,57.91,-34.0,-61.45,Still,Normal Sinus,Edge,Fever,0.17
+17,30.46,47556,2104,80,Normal Sinus,-0.013,-0.008,1.025,0.41,-0.29,-0.01,Still,Normal Sinus,Edge,Hypothermia,0.32
+18,28.46,41437,2030,83,Normal Sinus,0.047,0.031,1.044,0.34,-0.35,-0.43,Still,Normal Sinus,Edge,Hypothermia,0.22
+19,40.76,37314,2068,72,Normal Sinus,0.26,0.134,-1.224,160.51,147.79,87.33,Walking,Normal Sinus,Edge,Fever,0.29
+20,35.05,66766,2063,81,Normal Sinus,-0.092,0.091,1.091,-17.76,-28.72,-21.94,Still,Normal Sinus,Cloud,Normal,0.51
+1,33.19,80343,2057,66,Normal Sinus,0.029,0.013,1.002,-0.09,0.42,-0.19,Still,Normal Sinus,Edge,Hypothermia,0.07
+2,37.87,7714,2063,83,Normal Sinus,0.013,0.007,1.035,-0.01,0.08,0.41,Still,Normal Sinus,Cloud,Mild Fever,2.29
+3,36.42,81560,2038,69,Normal Sinus,0.032,-0.029,1.006,0.14,-0.14,-0.13,Still,Normal Sinus,Edge,Healthy,0.14
+4,31.47,13791,2118,70,Normal Sinus,-0.001,-0.048,0.965,0.08,0.27,-0.04,Still,Normal Sinus,Edge,Hypothermia,0.12
+5,35.59,51668,2193,80,Normal Sinus,-0.028,0.05,0.994,-0.3,0.27,0.42,Still,Normal Sinus,Cloud,Normal,0.44
+6,38.14,22587,2072,83,Normal Sinus,-0.221,0.182,1.058,-10.49,9.76,23.91,Still,Normal Sinus,Edge,Fever,0.09
+7,36.29,65790,2071,84,Normal Sinus,0.27,-0.075,1.223,21.2,-27.26,-14.53,Walking,Normal Sinus,Edge,Healthy,0.14
+8,37.12,5826,2028,60,Normal Sinus,-0.138,-0.229,1.146,0.96,16.37,3.5,Still,Normal Sinus,Cloud,Normal,0.85
+9,36.67,50658,2033,81,Normal Sinus,0.018,-0.003,1.023,0.31,-0.48,-0.14,Still,Normal Sinus,Edge,Healthy,0.14
+10,34.73,8427,2819,84,Normal Sinus,-0.29,-0.081,1.618,74.9,58.0,12.6,Walking,Normal Sinus,Edge,Hypothermia,0.24
+11,38.78,4301,1884,70,Normal Sinus,1.054,-1.133,-0.25,-136.63,-153.16,92.0,Walking,Normal Sinus,Edge,Fever,0.44
+12,31.43,58355,2026,65,Normal Sinus,0.024,-0.001,0.967,0.29,-0.11,0.39,Still,Normal Sinus,Edge,Hypothermia,0.41
+13,36.7,70623,2027,71,Normal Sinus,-0.007,0.01,0.987,-0.0,-0.0,0.33,Still,Normal Sinus,Edge,Healthy,0.21
+14,39.93,54729,2150,72,Normal Sinus,-0.046,0.072,1.165,-17.37,-4.45,9.17,Still,Normal Sinus,Edge,Fever,0.39
+15,39.86,15905,2331,70,Normal Sinus,-0.028,0.043,1.033,0.21,-0.28,0.39,Still,Normal Sinus,Edge,Fever,0.17
+16,28.54,22229,2312,81,Normal Sinus,0.17,0.134,0.875,-10.11,-14.97,-11.1,Still,Normal Sinus,Edge,Hypothermia,0.19
+17,33.39,65652,2109,76,Normal Sinus,-0.031,-0.216,1.487,63.93,-0.12,24.51,Walking,Normal Sinus,Edge,Hypothermia,0.38
+18,37.09,89353,2060,70,Normal Sinus,0.06,0.219,0.942,3.06,16.59,4.22,Still,Normal Sinus,Cloud,Normal,1.38
+19,35.88,61819,2050,68,Normal Sinus,0.029,-0.009,0.984,0.03,-0.27,0.29,Still,Normal Sinus,Cloud,Normal,0.75
+20,36.05,9995,2050,89,Normal Sinus,-0.233,-0.804,-1.426,68.88,104.83,15.72,Walking,Normal Sinus,Edge,Healthy,0.3
+21,36.26,60804,2061,87,Normal Sinus,-0.028,-0.022,0.985,-0.05,0.37,-0.19,Still,Normal Sinus,Edge,Healthy,0.22
+22,35.54,77828,2054,78,Normal Sinus,-0.264,-0.057,1.116,-27.39,25.07,-1.79,Still,Normal Sinus,Cloud,Normal,0.74
+23,41.89,14957,2029,70,Normal Sinus,0.441,0.02,0.682,21.51,75.26,-45.15,Still,Normal Sinus,Edge,Fever,0.48
+24,37.0,69283,2054,87,Normal Sinus,0.214,-0.133,0.995,-8.3,-24.0,-23.85,Still,Normal Sinus,Cloud,Normal,0.83
+25,37.58,32132,2037,64,Normal Sinus,0.045,-0.03,1.02,-0.23,-0.5,-0.05,Still,Normal Sinus,Cloud,Mild Fever,1.57
+26,33.93,60075,2045,62,Normal Sinus,-0.142,0.097,0.97,-9.97,-4.04,-9.98,Still,Normal Sinus,Edge,Hypothermia,0.29
+27,40.42,37820,2031,62,Normal Sinus,-0.011,-0.042,1.012,-0.47,0.23,0.39,Still,Normal Sinus,Edge,Fever,0.42
+28,38.85,21938,2053,68,Normal Sinus,0.015,0.016,0.964,0.19,-0.28,0.47,Still,Normal Sinus,Edge,Fever,0.35
+29,38.75,4523,2124,87,Normal Sinus,0.012,0.035,1.013,-0.09,0.05,0.14,Still,Normal Sinus,Edge,Fever,0.39
+30,36.15,87518,2193,73,Normal Sinus,-0.137,0.033,1.291,-10.58,-19.23,0.05,Walking,Normal Sinus,Edge,Healthy,0.23
+31,39.65,52417,2070,69,Normal Sinus,0.035,-0.042,1.018,-0.32,0.41,0.15,Still,Normal Sinus,Edge,Fever,0.4
+32,30.61,60545,2044,88,Normal Sinus,-0.006,0.001,0.957,0.27,-0.45,0.16,Still,Normal Sinus,Edge,Hypothermia,0.36
+33,39.09,41885,2064,61,Normal Sinus,0.006,0.057,1.185,-17.52,24.51,0.79,Still,Normal Sinus,Edge,Fever,0.31
+34,36.16,56369,2034,80,Normal Sinus,0.26,-0.137,0.885,-6.93,-20.34,7.67,Still,Normal Sinus,Edge,Healthy,0.45
+35,37.55,87242,2814,83,Normal Sinus,0.236,0.093,1.057,-28.65,11.92,4.64,Still,Normal Sinus,Cloud,Normal,1.3
+36,29.9,45473,1863,87,Normal Sinus,-0.239,-0.674,1.271,-50.0,44.33,-26.82,Walking,Normal Sinus,Edge,Hypothermia,0.18
+37,38.31,59915,2052,82,Normal Sinus,0.224,0.359,1.069,-4.46,54.59,-58.59,Still,Normal Sinus,Edge,Fever,0.34
+38,38.32,33754,2047,76,Normal Sinus,0.029,0.018,0.979,0.18,0.2,-0.14,Still,Normal Sinus,Edge,Fever,0.16
+39,40.73,37944,2175,85,Normal Sinus,-0.048,0.043,1.047,0.2,0.11,-0.1,Still,Normal Sinus,Edge,Fever,0.29
+1,38.1,89533,2050,62,Normal Sinus,-0.204,-0.046,1.104,-22.43,-12.78,-3.93,Still,Normal Sinus,Edge,Fever,0.1
+2,33.88,73786,2038,68,Normal Sinus,0.165,0.047,0.914,7.82,-3.61,-21.81,Still,Normal Sinus,Edge,Hypothermia,0.12
+3,40.96,15203,2073,86,Normal Sinus,0.255,-0.226,1.086,20.24,-29.36,6.25,Still,Normal Sinus,Edge,Fever,0.09
+4,41.71,55194,2142,80,Normal Sinus,0.251,-0.067,0.856,-1.81,-1.65,-10.86,Still,Normal Sinus,Edge,Fever,0.09
+5,36.51,62945,2209,62,Normal Sinus,0.197,-0.244,1.257,-25.01,-20.45,29.22,Walking,Normal Sinus,Edge,Healthy,0.13
+6,39.83,16884,2028,81,Normal Sinus,0.039,0.007,0.995,0.47,0.37,-0.11,Still,Normal Sinus,Edge,Fever,0.08
+7,33.29,41358,2041,69,Normal Sinus,-0.024,-0.176,1.104,11.82,16.8,8.76,Still,Normal Sinus,Edge,Hypothermia,0.06
+8,29.2,18114,2030,60,Normal Sinus,0.017,-0.046,1.024,0.09,0.2,-0.17,Still,Normal Sinus,Edge,Hypothermia,0.08
+9,29.55,63630,2070,86,Normal Sinus,0.031,0.026,1.003,-0.29,-0.4,-0.18,Still,Normal Sinus,Edge,Hypothermia,0.09
+10,39.93,78628,2823,88,Normal Sinus,0.555,0.16,0.837,-16.25,33.03,-13.61,Still,Normal Sinus,Edge,Fever,0.23
+11,34.14,86293,1875,68,Normal Sinus,-0.075,-0.171,0.978,-24.03,0.51,17.71,Still,Normal Sinus,Edge,Hypothermia,0.42
+12,39.47,23514,2068,72,Normal Sinus,-0.09,-0.573,0.92,-8.35,65.38,40.49,Still,Normal Sinus,Edge,Fever,0.42
+13,34.56,56977,2062,66,Normal Sinus,0.043,0.026,1.022,0.35,-0.21,0.08,Still,Normal Sinus,Edge,Hypothermia,0.4
+14,30.72,40489,2146,83,Normal Sinus,1.965,1.551,2.1,106.74,-118.7,92.81,Fall Detected,Normal Sinus,Edge,Hypothermia,0.52
+15,37.63,41724,2291,77,Normal Sinus,-0.174,-0.168,0.943,-1.09,20.53,-14.87,Still,Normal Sinus,Cloud,Mild Fever,4.32
+16,37.08,41238,2265,60,Normal Sinus,-0.024,-0.031,1.046,0.23,0.18,-0.3,Still,Normal Sinus,Cloud,Normal,1.14
+17,36.15,86814,2120,73,Normal Sinus,0.04,0.031,1.028,-0.04,-0.02,0.42,Still,Normal Sinus,Edge,Healthy,0.4
+18,37.22,9826,2065,87,Normal Sinus,0.12,0.037,1.149,26.61,17.19,-5.16,Still,Normal Sinus,Cloud,Normal,0.97
+19,41.68,37014,2046,70,Normal Sinus,0.199,-0.238,1.11,-28.49,-4.3,20.33,Still,Normal Sinus,Edge,Fever,0.11
+1,37.85,15010,2202,74,Normal Sinus,0.025,0.013,0.956,-0.16,-0.29,-0.15,Still,Normal Sinus,Cloud,Mild Fever,20.94
+2,36.7,17395,2054,84,Normal Sinus,-0.039,0.569,1.763,-60.23,54.51,-38.38,Running,Normal Sinus,Edge,Healthy,0.11
+3,29.55,55787,2035,90,Normal Sinus,0.04,0.048,0.95,0.35,-0.1,0.28,Still,Normal Sinus,Edge,Hypothermia,0.19
+4,35.04,16244,2055,80,Normal Sinus,-1.909,-1.85,0.083,5.22,-24.09,7.56,Running,Normal Sinus,Cloud,Normal,5.08
+5,36.37,81515,2026,89,Normal Sinus,0.235,-0.126,1.108,-29.25,-1.96,-25.0,Still,Normal Sinus,Edge,Healthy,0.14
+6,40.33,73214,2810,88,Normal Sinus,0.525,0.615,0.882,-58.17,2.5,22.83,Still,Normal Sinus,Edge,Fever,0.09
+7,36.45,17660,1872,66,Normal Sinus,-0.127,-0.056,1.271,-34.3,59.3,-19.78,Walking,Normal Sinus,Edge,Healthy,0.1
+8,41.93,76296,2023,81,Normal Sinus,0.027,-0.001,1.031,-0.31,-0.32,-0.04,Still,Normal Sinus,Edge,Fever,0.14
+9,29.91,74268,2030,76,Normal Sinus,0.097,-0.661,1.492,-33.1,-56.07,-56.17,Walking,Normal Sinus,Edge,Hypothermia,0.3
+10,36.16,67434,2168,76,Normal Sinus,0.363,-0.393,1.394,-48.05,-78.38,47.47,Walking,Normal Sinus,Edge,Healthy,3.07
+11,35.72,87707,2293,66,Normal Sinus,-0.04,-0.018,1.043,0.3,0.38,-0.36,Still,Normal Sinus,Cloud,Normal,0.75
+12,36.62,29745,2304,78,Normal Sinus,0.016,-0.43,0.609,46.83,-51.79,-74.93,Still,Normal Sinus,Edge,Healthy,0.24
+13,36.17,78157,2101,89,Normal Sinus,-0.021,0.198,1.514,32.03,-67.45,59.52,Walking,Normal Sinus,Edge,Healthy,0.39
+14,35.14,35871,2063,66,Normal Sinus,-0.123,-0.218,1.005,20.1,28.08,16.66,Still,Normal Sinus,Cloud,Normal,2.04
+15,35.71,35041,2051,84,Normal Sinus,0.04,-0.015,1.047,0.37,0.45,-0.02,Still,Normal Sinus,Cloud,Normal,1.78
+16,36.63,68834,2045,81,Normal Sinus,0.018,-0.007,1.041,0.39,0.34,0.25,Still,Normal Sinus,Edge,Healthy,0.61
+17,39.07,30230,2068,69,Normal Sinus,-0.17,0.168,1.255,-20.2,7.16,16.75,Walking,Normal Sinus,Edge,Fever,0.35
+18,36.35,66292,2043,81,Normal Sinus,-0.143,0.001,0.947,20.35,2.36,29.6,Still,Normal Sinus,Edge,Healthy,0.25
+19,36.64,72777,2072,67,Normal Sinus,-0.271,-0.12,1.016,21.59,-19.15,-27.9,Still,Normal Sinus,Edge,Healthy,0.47
+20,37.91,52779,2032,73,Normal Sinus,-0.034,-0.045,0.976,0.01,0.29,0.35,Still,Normal Sinus,Cloud,Mild Fever,0.93
+21,34.83,37494,2036,86,Normal Sinus,0.021,0.011,1.223,13.01,14.04,-24.77,Walking,Normal Sinus,Edge,Hypothermia,0.23
+22,38.96,1225,2035,80,Normal Sinus,0.07,0.165,1.024,22.6,13.57,28.31,Still,Normal Sinus,Edge,Fever,0.35
+23,36.77,36914,2068,84,Normal Sinus,-0.336,0.149,1.147,-79.68,-25.0,-29.41,Walking,Normal Sinus,Edge,Healthy,0.63
+24,37.16,68620,2058,80,Normal Sinus,-0.156,0.044,0.869,26.82,28.39,10.6,Still,Normal Sinus,Cloud,Normal,1.03
+25,35.23,12256,2154,71,Normal Sinus,-0.372,0.256,1.348,73.28,-17.3,-21.25,Walking,Normal Sinus,Cloud,Normal,1.32
+26,40.65,55030,2189,80,Normal Sinus,-0.109,0.028,1.094,-16.7,8.19,28.8,Still,Normal Sinus,Edge,Fever,0.51
+27,31.19,29574,2024,85,Normal Sinus,0.126,0.017,0.969,-14.68,-4.81,-27.82,Still,Normal Sinus,Edge,Hypothermia,0.2
+28,39.61,68471,2052,82,Normal Sinus,0.023,0.034,0.974,0.25,-0.04,0.16,Still,Normal Sinus,Edge,Fever,0.49
+29,39.71,33140,2066,64,Normal Sinus,-0.093,0.198,1.141,8.58,-20.9,-29.92,Still,Normal Sinus,Edge,Fever,0.22
+30,39.02,51410,2064,75,Normal Sinus,0.074,0.176,1.295,14.86,-11.84,14.46,Walking,Normal Sinus,Edge,Fever,0.38
+31,28.45,29047,2827,70,Normal Sinus,0.107,0.671,1.143,64.6,-5.57,-78.3,Walking,Normal Sinus,Edge,Hypothermia,2.06
+32,36.1,2193,1865,85,Normal Sinus,0.272,-0.68,1.623,43.38,10.61,-48.6,Walking,Normal Sinus,Edge,Healthy,0.35
+33,37.35,55409,2048,65,Normal Sinus,-0.798,0.541,1.49,16.03,-6.91,-31.67,Walking,Normal Sinus,Cloud,Normal,0.79
+34,41.04,77743,2058,81,Normal Sinus,-0.039,-0.007,1.002,0.33,-0.18,0.36,Still,Normal Sinus,Edge,Fever,0.22
+35,34.24,26427,2165,76,Normal Sinus,0.043,0.001,1.015,0.37,0.04,-0.2,Still,Normal Sinus,Edge,Hypothermia,0.3
+36,36.45,5057,2289,73,Normal Sinus,-0.03,0.038,1.018,-0.19,-0.45,-0.31,Still,Normal Sinus,Edge,Healthy,0.49
+37,36.16,31941,2307,60,Normal Sinus,-0.025,0.026,0.99,-0.4,-0.26,-0.03,Still,Normal Sinus,Edge,Healthy,0.22
+38,36.77,89555,2086,77,Normal Sinus,0.426,-0.108,1.338,30.42,25.77,76.75,Walking,Normal Sinus,Edge,Healthy,0.42
+39,41.16,53368,2045,72,Normal Sinus,-0.078,-0.246,1.2,-20.83,1.77,-7.42,Walking,Normal Sinus,Edge,Fever,0.5
+40,40.5,13867,2068,79,Normal Sinus,0.022,0.003,1.049,-0.48,0.21,0.27,Still,Normal Sinus,Edge,Fever,0.28
+41,37.29,38051,2029,88,Normal Sinus,0.13,0.064,1.152,12.06,19.99,-37.5,Still,Normal Sinus,Cloud,Normal,1.56
+42,29.42,16909,2071,78,Normal Sinus,0.033,-0.051,1.219,-22.24,28.57,22.57,Walking,Normal Sinus,Edge,Hypothermia,0.29
+43,35.71,48028,2044,86,Normal Sinus,0.045,0.043,0.993,-0.29,0.06,0.17,Still,Normal Sinus,Cloud,Normal,1.12
+44,36.27,32702,2060,85,Normal Sinus,0.298,-0.514,0.632,68.31,58.07,-36.7,Still,Normal Sinus,Edge,Healthy,0.15
+45,37.79,8173,2035,66,Normal Sinus,-0.006,-0.047,1.0,-0.19,0.13,0.14,Still,Normal Sinus,Cloud,Mild Fever,1.23
+46,36.05,79096,2068,67,Normal Sinus,-0.241,0.097,0.982,-7.6,-21.75,-4.17,Still,Normal Sinus,Edge,Healthy,0.21
+47,36.06,11120,2041,76,Normal Sinus,-0.07,0.205,1.029,7.29,11.14,16.8,Still,Normal Sinus,Edge,Healthy,0.22
+48,36.21,63791,2034,67,Normal Sinus,-0.533,0.572,1.167,12.1,-15.34,-41.58,Walking,Normal Sinus,Edge,Healthy,0.4
+49,41.24,49851,2063,72,Normal Sinus,-0.04,-0.032,1.034,0.4,-0.49,0.09,Still,Normal Sinus,Edge,Fever,0.23
+50,36.17,26524,2126,74,Normal Sinus,0.657,-0.321,1.267,1.0,-73.67,0.53,Walking,Normal Sinus,Edge,Healthy,0.6
+51,39.52,70197,2177,67,Normal Sinus,0.048,0.045,1.014,0.32,-0.43,-0.47,Still,Normal Sinus,Edge,Fever,0.2
+52,30.08,79573,2057,71,Normal Sinus,0.025,0.003,0.992,-0.29,0.02,0.09,Still,Normal Sinus,Edge,Hypothermia,0.5
+53,31.62,46444,2034,86,Normal Sinus,0.026,0.048,1.032,0.11,0.45,0.25,Still,Normal Sinus,Edge,Hypothermia,0.9
+54,39.58,21004,2052,62,Normal Sinus,0.279,0.107,1.01,-20.23,1.7,20.44,Still,Normal Sinus,Edge,Fever,0.53
+55,36.29,20480,2050,85,Normal Sinus,-0.099,-0.127,1.217,-29.88,7.75,4.6,Walking,Normal Sinus,Edge,Healthy,0.21
+1,39.08,79309,2064,79,Normal Sinus,-0.08,0.009,0.903,-10.12,-15.5,7.68,Still,Normal Sinus,Edge,Fever,0.08
+2,36.35,88338,2070,88,Normal Sinus,0.294,-0.231,1.121,26.06,16.49,17.76,Still,Normal Sinus,Edge,Healthy,0.12
+3,32.98,10069,2033,69,Normal Sinus,0.004,-0.025,1.032,0.46,0.15,-0.41,Still,Normal Sinus,Edge,Hypothermia,0.21
+4,37.46,23053,2139,62,Normal Sinus,0.026,-0.031,0.964,-0.04,-0.24,-0.35,Still,Normal Sinus,Cloud,Normal,38.31
+5,35.41,80108,2188,70,Normal Sinus,-0.036,0.137,0.948,29.33,20.37,29.98,Still,Normal Sinus,Cloud,Normal,1.88
+6,34.57,43366,2052,79,Normal Sinus,-0.29,0.051,1.022,-4.12,-4.7,28.05,Still,Normal Sinus,Edge,Hypothermia,0.4
+7,35.73,74427,2053,86,Normal Sinus,-0.292,0.119,1.172,19.71,13.66,5.59,Walking,Normal Sinus,Cloud,Normal,0.86
+8,36.59,77322,2054,86,Normal Sinus,0.021,-0.02,0.955,-0.0,0.32,-0.24,Still,Normal Sinus,Edge,Healthy,0.34
+9,36.35,58332,2032,85,Normal Sinus,0.081,-0.066,1.115,13.79,19.66,19.06,Still,Normal Sinus,Edge,Healthy,0.24
+10,31.88,68489,2836,60,Normal Sinus,-0.107,0.135,1.191,-11.35,6.87,-3.53,Walking,Normal Sinus,Edge,Hypothermia,1.3
+11,34.38,45765,1883,85,Normal Sinus,-0.017,0.031,1.032,-0.17,0.12,-0.42,Still,Normal Sinus,Edge,Hypothermia,0.49
+12,38.58,87739,2042,88,Normal Sinus,-0.027,0.012,0.993,0.09,0.37,-0.36,Still,Normal Sinus,Edge,Fever,0.31
+13,37.73,28692,2028,87,Normal Sinus,-0.018,-0.041,0.951,-0.43,-0.31,-0.32,Still,Normal Sinus,Cloud,Mild Fever,1.52
+14,41.41,78217,2186,87,Normal Sinus,0.14,0.255,1.299,20.09,20.36,-49.32,Walking,Normal Sinus,Edge,Fever,0.41
+15,36.43,88255,2308,86,Normal Sinus,-0.047,0.161,1.225,-11.17,28.88,1.94,Walking,Normal Sinus,Edge,Healthy,0.52
+16,35.87,21219,2276,72,Normal Sinus,0.19,-0.053,1.02,43.7,-51.64,32.78,Still,Normal Sinus,Cloud,Normal,1.67
+17,29.12,61761,2111,87,Normal Sinus,0.732,-0.247,1.451,0.13,-73.29,71.03,Walking,Normal Sinus,Edge,Hypothermia,0.47
+18,35.2,57628,2024,82,Normal Sinus,-0.044,-0.022,1.012,0.27,0.26,0.47,Still,Normal Sinus,Cloud,Normal,1.12
+19,38.21,2536,2060,74,Normal Sinus,0.023,0.012,0.957,0.31,-0.16,-0.14,Still,Normal Sinus,Edge,Fever,0.14
+20,36.44,17036,2029,78,Normal Sinus,-0.173,-0.273,1.47,79.16,73.94,-25.29,Walking,Normal Sinus,Edge,Healthy,0.7
+21,35.53,54941,2064,90,Normal Sinus,0.46,0.515,1.77,49.88,-33.51,-22.92,Running,Normal Sinus,Cloud,Normal,1.62
+22,28.83,74056,2053,64,Normal Sinus,0.017,-0.045,1.044,-0.3,-0.14,-0.16,Still,Normal Sinus,Edge,Hypothermia,0.33
+23,36.48,66930,2032,61,Normal Sinus,-0.014,0.027,1.241,-2.38,-17.66,15.41,Walking,Normal Sinus,Edge,Healthy,0.64
+24,36.73,14579,2047,87,Normal Sinus,0.216,-0.194,1.223,-15.62,-27.79,-20.0,Walking,Normal Sinus,Edge,Healthy,0.42
+25,36.5,66601,2060,76,Normal Sinus,0.016,0.026,1.011,-0.03,0.14,-0.06,Still,Normal Sinus,Edge,Healthy,0.21
+26,35.16,52014,2024,86,Normal Sinus,-0.033,0.02,1.038,0.31,0.41,-0.3,Still,Normal Sinus,Cloud,Normal,0.73
+27,35.35,88086,2052,73,Normal Sinus,0.676,-0.199,0.952,-56.29,-19.97,-42.47,Still,Normal Sinus,Cloud,Normal,0.79
+28,37.41,51137,2054,83,Normal Sinus,-0.64,-0.201,1.635,-49.98,-68.24,-66.87,Walking,Normal Sinus,Cloud,Normal,1.06
+29,36.56,46006,2121,85,Normal Sinus,0.008,-0.005,0.994,-0.28,-0.18,0.41,Still,Normal Sinus,Edge,Healthy,0.32
+30,41.35,63538,2183,66,Normal Sinus,-0.092,-0.598,0.966,-18.48,-148.04,-83.68,Still,Normal Sinus,Edge,Fever,0.48
+31,37.95,23811,2073,69,Normal Sinus,0.137,-0.08,1.044,23.92,-21.17,5.75,Still,Normal Sinus,Cloud,Mild Fever,5.94
+32,37.99,85731,2069,81,Normal Sinus,-0.217,-0.16,1.013,23.07,22.9,25.43,Still,Normal Sinus,Cloud,Mild Fever,1.7
+33,36.52,10922,2040,89,Normal Sinus,-0.288,-0.227,1.069,2.25,14.0,0.29,Still,Normal Sinus,Edge,Healthy,0.49
+34,39.23,73942,2060,78,Normal Sinus,-0.064,0.067,0.802,-56.45,50.82,-57.78,Still,Normal Sinus,Edge,Fever,0.4
+35,32.3,72186,2820,89,Normal Sinus,0.044,0.531,1.416,-58.48,23.12,-70.37,Walking,Normal Sinus,Edge,Hypothermia,1.12
+36,35.47,25816,1865,72,Normal Sinus,1.014,-1.012,2.341,27.51,-154.23,80.79,Running,Normal Sinus,Cloud,Normal,1.32
+37,36.46,59135,2039,62,Normal Sinus,0.296,1.263,-0.29,26.6,106.1,-126.36,Walking,Normal Sinus,Edge,Healthy,0.39
+38,36.36,85813,2059,68,Normal Sinus,-0.021,0.028,1.028,0.42,-0.48,0.37,Still,Normal Sinus,Edge,Healthy,0.27
+39,33.0,31902,2155,67,Normal Sinus,-0.476,-0.641,1.713,-9.76,78.93,-64.88,Running,Normal Sinus,Edge,Hypothermia,0.48
+40,29.41,24302,2293,60,Normal Sinus,0.292,-0.459,0.939,62.77,57.54,-52.23,Still,Normal Sinus,Edge,Hypothermia,0.14
+41,36.04,16506,2291,80,Normal Sinus,-0.111,0.242,1.001,-10.5,18.14,-16.54,Still,Normal Sinus,Edge,Healthy,0.19
+42,37.37,34901,2104,63,Normal Sinus,0.046,-0.024,1.043,0.09,0.42,-0.04,Still,Normal Sinus,Cloud,Normal,0.97
+43,36.13,59008,2058,72,Normal Sinus,-0.013,-0.017,1.017,-0.39,0.45,0.31,Still,Normal Sinus,Edge,Healthy,0.2
+44,35.32,4024,2027,89,Normal Sinus,-0.05,-0.313,1.426,-0.09,-24.39,-59.44,Walking,Normal Sinus,Cloud,Normal,1.58
+45,36.55,41324,2058,70,Normal Sinus,-0.168,0.008,1.089,-19.32,20.01,29.74,Still,Normal Sinus,Edge,Healthy,0.4
+46,36.69,51673,2073,62,Normal Sinus,0.019,-0.038,0.961,-0.06,0.08,-0.29,Still,Normal Sinus,Edge,Healthy,0.32
+47,37.74,36685,2052,69,Normal Sinus,-0.778,-0.076,1.714,-53.7,26.85,1.23,Running,Normal Sinus,Cloud,Mild Fever,1.66
+48,30.25,39428,2031,81,Normal Sinus,0.269,0.195,0.885,-0.19,28.19,21.46,Still,Normal Sinus,Edge,Hypothermia,0.41
+49,36.36,64438,2068,86,Normal Sinus,-0.382,0.444,1.418,38.14,62.55,-72.44,Walking,Normal Sinus,Edge,Healthy,0.19
+50,36.7,68188,2032,65,Normal Sinus,0.399,-0.145,1.056,-58.52,-36.75,-35.51,Still,Normal Sinus,Edge,Healthy,0.54
+51,35.21,67309,2025,69,Normal Sinus,0.388,-0.629,1.041,42.3,40.38,-42.12,Walking,Normal Sinus,Cloud,Normal,1.54
+52,36.0,73201,2039,78,Normal Sinus,-0.183,0.164,1.293,13.86,-13.2,22.17,Walking,Normal Sinus,Edge,Healthy,0.38
+53,40.13,48498,2027,67,Normal Sinus,1.944,1.527,1.857,-167.2,108.15,145.59,Fall Detected,Normal Sinus,Edge,Fever,0.32
+54,40.97,80783,2161,83,Normal Sinus,0.02,0.004,0.986,-0.1,0.42,0.42,Still,Normal Sinus,Edge,Fever,0.41
+55,34.39,28861,2168,66,Normal Sinus,0.026,0.031,1.04,0.22,0.2,0.02,Still,Normal Sinus,Edge,Hypothermia,0.53
+56,33.3,45215,2041,79,Normal Sinus,0.167,0.07,0.902,-15.08,17.92,17.55,Still,Normal Sinus,Edge,Hypothermia,0.49
+57,39.32,60882,2039,66,Normal Sinus,-0.018,-0.017,1.041,-0.04,0.17,0.41,Still,Normal Sinus,Edge,Fever,0.65
+58,41.76,31633,2042,69,Normal Sinus,0.336,-0.059,1.682,21.54,-25.11,50.4,Walking,Normal Sinus,Edge,Fever,0.57
+59,38.16,16537,2073,85,Normal Sinus,-0.531,-0.4,1.124,-51.89,-26.96,78.26,Walking,Normal Sinus,Edge,Fever,0.45
+60,36.71,53126,2838,80,Normal Sinus,0.281,-0.092,1.068,-61.98,34.22,35.86,Still,Normal Sinus,Edge,Healthy,0.25
+61,37.18,38931,1883,80,Normal Sinus,-0.266,0.11,1.21,24.73,20.44,29.59,Walking,Normal Sinus,Cloud,Normal,1.51
+62,35.55,87914,2055,85,Normal Sinus,-0.12,0.094,0.947,5.58,-17.52,-22.41,Still,Normal Sinus,Cloud,Normal,1.47
+63,39.74,86420,2049,66,Normal Sinus,-0.175,0.23,1.282,21.65,-9.65,-25.2,Walking,Normal Sinus,Edge,Fever,0.36
+64,30.77,79226,2181,61,Normal Sinus,0.797,0.204,1.747,40.9,-46.64,-16.24,Running,Normal Sinus,Edge,Hypothermia,0.41
+65,33.2,37407,2298,62,Normal Sinus,-0.022,0.059,1.004,23.72,-18.58,-3.17,Still,Normal Sinus,Edge,Hypothermia,0.51
+66,33.54,88486,2305,83,Normal Sinus,0.044,-0.042,0.972,0.41,-0.45,-0.26,Still,Normal Sinus,Edge,Hypothermia,0.47
+67,36.42,52930,2106,64,Normal Sinus,0.111,0.225,0.964,-25.23,26.98,22.45,Still,Normal Sinus,Edge,Healthy,0.35
+68,39.09,4740,2054,80,Normal Sinus,0.045,-0.046,0.987,-0.47,-0.12,-0.24,Still,Normal Sinus,Edge,Fever,0.46
+69,29.67,13941,2069,61,Normal Sinus,-0.252,-0.089,1.09,1.17,19.63,-7.33,Still,Normal Sinus,Edge,Hypothermia,0.43
+70,37.6,1154,2061,85,Normal Sinus,-0.038,-0.039,1.029,0.17,-0.15,0.12,Still,Normal Sinus,Cloud,Mild Fever,1.38
+71,35.77,11913,2052,62,Normal Sinus,-1.23,-1.39,1.291,125.56,68.53,-174.95,Running,Normal Sinus,Cloud,Normal,1.28
+72,35.53,5405,2044,73,Normal Sinus,-0.756,0.162,0.779,-50.0,-24.53,33.94,Still,Normal Sinus,Cloud,Normal,1.54
+73,33.2,43594,2053,88,Normal Sinus,0.495,0.075,0.627,10.11,-61.52,33.33,Still,Normal Sinus,Edge,Hypothermia,0.55
+74,39.41,49947,2069,88,Normal Sinus,-0.199,-0.054,1.147,26.7,28.16,-1.4,Still,Normal Sinus,Edge,Fever,0.45
+75,39.59,54874,2031,73,Normal Sinus,-0.011,0.038,0.957,-0.32,0.13,-0.21,Still,Normal Sinus,Edge,Fever,0.47
+76,36.12,68327,2050,82,Normal Sinus,-0.037,0.012,0.995,0.1,0.04,0.4,Still,Normal Sinus,Edge,Healthy,0.55
+77,39.92,13985,2038,81,Normal Sinus,0.121,0.154,1.146,14.09,-6.79,-4.73,Still,Normal Sinus,Edge,Fever,0.51
+78,40.85,30289,2023,77,Normal Sinus,-0.276,-0.107,0.963,14.4,25.05,3.24,Still,Normal Sinus,Edge,Fever,0.35
+79,36.02,69021,2153,77,Normal Sinus,0.24,0.161,1.14,-11.04,-12.12,-19.15,Still,Normal Sinus,Edge,Healthy,0.56
+80,36.61,68282,2209,85,Normal Sinus,-0.078,-0.162,0.866,-13.29,-6.59,-4.14,Still,Normal Sinus,Edge,Healthy,0.3
+81,36.05,68227,2062,68,Normal Sinus,0.261,-0.238,1.031,-5.57,7.87,2.04,Still,Normal Sinus,Edge,Healthy,0.5
+82,37.85,33695,2054,80,Normal Sinus,-0.093,0.088,0.904,12.06,-22.38,26.73,Still,Normal Sinus,Cloud,Mild Fever,1.29
+83,34.81,40801,2048,60,Normal Sinus,0.005,0.455,1.149,-2.37,44.25,-45.24,Walking,Normal Sinus,Edge,Hypothermia,0.68
+84,36.04,39559,2053,88,Normal Sinus,0.534,0.139,0.998,40.58,63.06,-16.18,Still,Normal Sinus,Edge,Healthy,0.37
+85,41.86,85043,2804,89,Normal Sinus,-1.832,1.072,2.977,-25.82,79.04,19.99,Fall Detected,Normal Sinus,Edge,Fever,0.32
+86,36.17,42620,1849,81,Normal Sinus,0.251,0.091,1.231,0.91,14.88,23.81,Walking,Normal Sinus,Edge,Healthy,0.55
+87,29.22,29465,2045,86,Normal Sinus,0.038,0.18,1.029,12.19,-23.33,22.67,Still,Normal Sinus,Edge,Hypothermia,0.36
+88,36.35,39122,2029,85,Normal Sinus,0.225,-0.075,1.039,-22.27,-6.59,0.76,Still,Normal Sinus,Edge,Healthy,0.77
+89,35.45,73344,2162,70,Normal Sinus,-0.661,0.38,0.995,71.81,-29.42,54.45,Walking,Normal Sinus,Cloud,Normal,1.27
+90,34.43,86395,2301,84,Normal Sinus,0.004,-0.015,1.018,0.38,0.12,-0.26,Still,Normal Sinus,Edge,Hypothermia,1.0
+91,37.42,27438,2276,76,Normal Sinus,-0.028,-0.32,1.747,17.88,-43.03,10.2,Walking,Normal Sinus,Cloud,Normal,1.53
+92,41.87,43519,2131,63,Normal Sinus,0.013,0.049,0.99,-0.02,-0.17,0.01,Still,Normal Sinus,Edge,Fever,0.41
+93,29.04,49161,2045,68,Normal Sinus,-0.13,0.172,0.881,-26.23,23.16,5.02,Still,Normal Sinus,Edge,Hypothermia,0.23
+94,37.84,17838,2028,63,Normal Sinus,-0.407,-0.256,0.604,-43.57,-45.47,-41.59,Still,Normal Sinus,Cloud,Mild Fever,1.28
+95,36.31,51922,2050,83,Normal Sinus,-0.109,-0.031,1.024,-16.03,28.69,14.48,Still,Normal Sinus,Edge,Healthy,0.44
+96,36.62,43579,2034,61,Normal Sinus,0.009,-0.249,1.133,0.96,-18.99,-23.91,Still,Normal Sinus,Edge,Healthy,0.76
+97,40.61,1080,2035,87,Normal Sinus,-0.129,-0.1,0.896,-2.89,9.31,6.55,Still,Normal Sinus,Edge,Fever,0.49
+98,37.93,79532,2045,68,Normal Sinus,-0.132,0.242,1.145,-20.99,-9.49,17.13,Still,Normal Sinus,Cloud,Mild Fever,3.87
+99,35.42,69955,2060,72,Normal Sinus,0.016,0.043,1.011,0.49,-0.37,-0.04,Still,Normal Sinus,Cloud,Normal,2.85
+100,36.04,31335,2024,80,Normal Sinus,-0.19,-0.173,1.086,2.25,8.05,-21.33,Still,Normal Sinus,Edge,Healthy,0.46
+101,36.73,46745,2042,68,Normal Sinus,-0.15,0.217,1.003,14.74,15.7,13.53,Still,Normal Sinus,Edge,Healthy,0.86
+102,35.17,46895,2038,64,Normal Sinus,-0.674,-0.628,0.843,-25.76,13.83,-34.64,Walking,Normal Sinus,Cloud,Normal,3.62
+103,31.15,20290,2023,76,Normal Sinus,-0.529,0.354,1.564,56.15,-27.43,-12.96,Walking,Normal Sinus,Edge,Hypothermia,0.46
+104,37.19,38734,2125,75,Normal Sinus,0.007,0.035,0.974,-0.23,-0.35,-0.06,Still,Normal Sinus,Cloud,Normal,0.92
+105,30.76,71808,2209,69,Normal Sinus,0.048,-0.007,0.898,1.53,-3.02,-25.7,Still,Normal Sinus,Edge,Hypothermia,0.54
+106,40.87,65458,2070,84,Normal Sinus,0.062,-0.211,1.188,-10.87,-16.36,7.3,Walking,Normal Sinus,Edge,Fever,0.54
+107,35.1,9702,2045,81,Normal Sinus,-0.078,-0.005,1.221,-22.69,20.05,5.34,Walking,Normal Sinus,Cloud,Normal,1.44
+108,39.24,52714,2072,69,Normal Sinus,0.112,-1.603,2.399,-169.42,-30.13,-89.55,Running,Normal Sinus,Edge,Fever,0.6
+109,35.11,18465,2053,64,Normal Sinus,0.002,0.027,0.99,0.43,0.26,0.08,Still,Normal Sinus,Cloud,Normal,1.38
+110,36.92,89423,2836,67,Normal Sinus,0.353,0.533,0.881,-18.44,-74.38,7.03,Still,Normal Sinus,Cloud,Normal,0.97
+111,37.61,32113,1893,63,Normal Sinus,-0.015,-0.03,0.991,0.01,0.32,0.21,Still,Normal Sinus,Cloud,Mild Fever,1.9
+112,38.21,21865,2036,78,Normal Sinus,0.206,-0.202,1.241,-16.5,-1.29,-10.36,Walking,Normal Sinus,Edge,Fever,0.49
+113,35.84,38358,2023,75,Normal Sinus,0.611,0.113,1.22,-22.17,15.21,64.6,Walking,Normal Sinus,Cloud,Normal,0.77
+114,35.38,75751,2180,83,Normal Sinus,-0.211,0.131,1.103,-8.17,23.8,-29.9,Still,Normal Sinus,Cloud,Normal,1.39
